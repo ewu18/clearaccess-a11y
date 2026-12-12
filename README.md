@@ -7,6 +7,7 @@
   <a href="#results-so-far"><img src="https://img.shields.io/badge/Results-ours_vs_axe--core-2f80ed?logo=googleanalytics&logoColor=white" alt="Results: ClearAccess vs axe-core"></a>
   <a href="docs/ARCHITECTURE.md"><img src="https://img.shields.io/badge/Docs-Architecture-0e8c7f?logo=readthedocs&logoColor=white" alt="Docs: architecture"></a>
   <a href="docs/API.md"><img src="https://img.shields.io/badge/Docs-API-0e8c7f?logo=readthedocs&logoColor=white" alt="Docs: API"></a>
+  <a href="#running-it"><img src="https://img.shields.io/badge/node-%E2%89%A520-339933?logo=nodedotjs&logoColor=white" alt="Node.js 20 or later"></a>
   <a href="https://github.com/juyuanjuyuan/testflight"><img src="https://img.shields.io/badge/Original-Team_Repo-555555?logo=github&logoColor=white" alt="Original team repository"></a>
 </p>
 

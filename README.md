@@ -185,11 +185,9 @@ CI (`.github/workflows/a11y-audit.yml`) audits the fixed shop on every push and 
 - A real-screen-reader verification mode (NVDA / VoiceOver via Guidepup) for the steps that matter most.
 
 
-## Built this weekend / third-party components
+## Third-party components
 
-Prior work: none. We did a small feasibility spike before the weekend to check the approach; none of that code is in this repo, and everything here was built during Test Flight.
-
-Third-party components, used unchanged:
+Used unchanged:
 - [`@guidepup/virtual-screen-reader`](https://github.com/guidepup/virtual-screen-reader) (Guidepup, MIT) simulates what a screen reader announces. What we built on top: the per-step comparison of what appeared on screen with what the screen reader conveyed, the planner that only ever hears that output (information barrier), and the fix-and-verify loop.
 - [Playwright](https://playwright.dev) drives Chromium; [axe-core](https://github.com/dequelabs/axe-core) is the static baseline we compare against; [Ajv](https://ajv.js.org) validates reports against `docs/report.schema.json` in tests only.
 - The web app uses React and Vite.

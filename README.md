@@ -4,14 +4,17 @@
 
 <p align="center">
   <a href="https://github.com/ewu18/clearaccess-a11y/actions/workflows/a11y-audit.yml"><img src="https://github.com/ewu18/clearaccess-a11y/actions/workflows/a11y-audit.yml/badge.svg" alt="CI: task-level accessibility audit of the fixed shop"></a>
-  <img src="https://img.shields.io/badge/node-22-339933?logo=nodedotjs&logoColor=white" alt="Node 22">
+  <a href="#results-so-far"><img src="https://img.shields.io/badge/Results-ours_vs_axe--core-2f80ed?logo=googleanalytics&logoColor=white" alt="Results: ClearAccess vs axe-core"></a>
+  <a href="docs/ARCHITECTURE.md"><img src="https://img.shields.io/badge/Docs-Architecture-0e8c7f?logo=readthedocs&logoColor=white" alt="Docs: architecture"></a>
+  <a href="docs/API.md"><img src="https://img.shields.io/badge/Docs-API-0e8c7f?logo=readthedocs&logoColor=white" alt="Docs: API"></a>
+  <a href="https://github.com/juyuanjuyuan/testflight"><img src="https://img.shields.io/badge/Original-Team_Repo-555555?logo=github&logoColor=white" alt="Original team repository"></a>
 </p>
 
 We don't score pages. We check whether a screen-reader or keyboard user can actually **finish checkout**, show exactly where they get stuck, then fix the code and re-run the same task to prove the fix works.
 
 Give it a URL. An AI agent that hears only what a screen reader would say works through the site with the keyboard, the way a screen-reader user would. Every step records what appeared on screen next to what the user actually heard, so a silent "Card declined" is caught the moment it happens. Blocking problems get a code fix, and the fix only counts if the same task then completes.
 
-On the 19 barriers planted in our demo sites, ClearAccess caught **18**; axe-core caught **0** (see [Results so far](#results-so-far)). Docs: [Architecture](docs/ARCHITECTURE.md) · [API](docs/API.md)
+On the 19 barriers planted in our demo sites, ClearAccess caught **18**; axe-core caught **0** (see [Results so far](#results-so-far)).
 
 ![Demo: an AI agent that hears only what a screen reader says audits a shop, gets trapped in a members-only popup at checkout, finds the coupon button cannot be reached by keyboard, fixes the code and re-tests until the purchase completes](docs/demo.gif)
 
@@ -135,6 +138,8 @@ Reproduce: `node eval/run.mjs --replay eval/traces` (no browser; the judge colum
 
 
 ## Running it
+
+Requires Node.js 20 or later (CI runs on Node.js 22).
 
 ```bash
 cp .env.example .env            # Sciforium key and model strings (with the /deployments/<id>/ prefix); never committed

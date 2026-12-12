@@ -8,6 +8,7 @@
   <a href="docs/ARCHITECTURE.md"><img src="https://img.shields.io/badge/Docs-Architecture-0e8c7f?logo=readthedocs&logoColor=white" alt="Docs: architecture"></a>
   <a href="docs/API.md"><img src="https://img.shields.io/badge/Docs-API-0e8c7f?logo=readthedocs&logoColor=white" alt="Docs: API"></a>
   <a href="#running-it"><img src="https://img.shields.io/badge/node-%E2%89%A520-339933?logo=nodedotjs&logoColor=white" alt="Node.js 20 or later"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
   <a href="https://github.com/juyuanjuyuan/testflight"><img src="https://img.shields.io/badge/Original-Team_Repo-555555?logo=github&logoColor=white" alt="Original team repository"></a>
 </p>
 
@@ -192,5 +193,9 @@ Used unchanged:
 - [Playwright](https://playwright.dev) drives Chromium; [axe-core](https://github.com/dequelabs/axe-core) is the static baseline we compare against; [Ajv](https://ajv.js.org) validates reports against `docs/report.schema.json` in tests only.
 - The web app uses React and Vite.
 - `sites/bad/` is an unmodified local copy of the W3C Before and After Demonstration ("after" version), redistributed under the W3C Document and Software Licenses (see `sites/bad/README.md`), used only to measure false positives.
+
+## License
+
+MIT, see [LICENSE](LICENSE). Third-party components keep their own licenses (listed above).
 
 hooray

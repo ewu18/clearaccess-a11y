@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Task-level accessibility audit: can a screen-reader or keyboard user actually finish checkout?",
+  "license": "MIT",
   "engines": { "node": ">=20" },
   "bin": { "a11y-audit": "./cli.mjs" },
   "scripts": {
